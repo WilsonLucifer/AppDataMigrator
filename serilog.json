@@ -1,0 +1,14 @@
+{
+  "Using": ["Serilog.Sinks.File"],
+  "MinimumLevel": "Information",
+  "WriteTo": [
+    {
+      "Name": "File",
+      "Args": {
+        "path": "D:\\MigrationLogs\\app_{Date}.log",
+        "rollingInterval": "Day",
+        "outputTemplate": "{Timestamp:yyyy-MM-dd HH:mm:ss.fff zzz} [{Level:u3}] {Message:lj} {Exception}{NewLine}"
+      }
+    }
+  ]
+}

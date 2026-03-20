@@ -1,0 +1,55 @@
+# .NET Core dependencies
+obj/
+bin/
+
+# IDE and editor files
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Log files
+*.log
+logs/
+
+# Build outputs
+*.dll
+*.exe
+*.pdb
+*.vshost.exe
+
+# NuGet packages
+packages/
+.nuget/
+
+# Environment variables
+.env
+*.env
+
+# Test results
+TestResults/
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
+
+# User-specific files
+*.suo
+*.user
+*.userprefs
+
+# TypeScript
+*.tsbuildinfo
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+
+# Rider
+.idea/

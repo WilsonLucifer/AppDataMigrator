@@ -1,0 +1,9 @@
+{
+  "TargetBasePath": "D:\\AppDataMigration",
+  "ThreadCount": 8,
+  "BufferSizeKB": 128,
+  "ChecksumAlgorithm": "SHA256",
+  "LogPath": "D:\\MigrationLogs",
+  "BackupEnabled": true,
+  "CreateSymlinks": true
+}
